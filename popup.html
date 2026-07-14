@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Download All Images</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="head">
+      <span class="brand">Cleanor</span>
+      <span class="sub">Download All Images</span>
+    </header>
+
+    <main class="body">
+      <button class="cap primary" data-act="download-all" type="button">
+        <span class="cap-title">Download every image</span>
+        <span class="cap-note">Packs them into one .zip</span>
+      </button>
+
+      <div id="access" class="access" hidden>
+        <p>
+          Without site access the images are saved one by one. Grant it and they arrive as a
+          single archive instead.
+        </p>
+        <button id="grant" class="grant" type="button">Allow packing into one .zip</button>
+      </div>
+
+      <label class="opt">
+        <input id="subfolder" type="checkbox" checked />
+        <span>Save into a <code>Cleanor</code> folder</span>
+      </label>
+
+      <p class="privacy">Images never leave your device. No account, no watermark.</p>
+    </main>
+
+    <footer class="foot">
+      <a id="site" href="#" target="_blank" rel="noopener">Open the full image toolkit &rarr;</a>
+    </footer>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
